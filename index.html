@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Для мамы</title>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@600&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Мамочка, это тебе</h1>
+  <p>Нажми на конверт</p>
+  <button class="env" aria-label="Открыть письмо" aria-expanded="false">
+    <span class="back"></span>
+    <span class="sheet">Моей родной маме ♥</span>
+    <span class="front"></span>
+    <span class="flap"></span>
+    <span class="seal">♥</span>
+  </button>
+  <article class="letter" hidden>
+    <h2>Дорогая мама!</h2>
+    <p>Есть слова, которые мы говорим слишком редко. Поэтому я решил собрать их здесь, рядом с твоими фотографиями.</p>
+    <p>Спасибо за твоё тепло, за бессонные ночи, за терпение и за то, что ты всегда веришь в меня. Дом там, где звучит твой голос.</p>
+    <p>Я люблю тебя. Листай дальше ↓</p>
+  </article>
+</header>
+
+<section class="wave music">
+  <h2>Мама, родная</h2>
+  <audio controls preload="metadata" src="music/mama.mp3"></audio>
+  <a class="btn" href="music/mama.mp3" download="Мама, родная.mp3">Скачать песню</a>
+</section>
+
+<section class="story">
+  <h2>Когда ты была маленькой</h2>
+  <figure><img src="photos/1.jpg" alt="Девочка с белым бантом в зелёном платье"><figcaption>Большой бант и серьёзный взгляд. Ещё никто не знал, какой чудесной мамой станет эта девочка.</figcaption></figure>
+  <h2>Юность</h2>
+  <figure class="l"><img src="photos/2.jpg" loading="lazy" alt="Две девушки у памятника Исмоилу Сомони"><figcaption>Солнечный день, вся жизнь впереди.</figcaption></figure>
+  <figure class="r"><img src="photos/3.jpg" loading="lazy" alt="Две девушки в саду"><figcaption>Улыбка, которую я знаю с первых дней жизни.</figcaption></figure>
+  <figure class="small l"><img src="photos/4.jpg" loading="lazy" alt="Чёрно-белый портрет"><figcaption>Какая же ты красивая.</figcaption></figure>
+  <h2>Начало нашей семьи</h2>
+  <figure><img src="photos/5.jpg" loading="lazy" alt="Жених несёт невесту на руках по берегу"><figcaption>День, с которого всё началось.</figcaption></figure>
+  <h2>Ты сегодня</h2>
+  <figure><img src="photos/6.jpg" loading="lazy" alt="Мама и папа обнимаются"><figcaption>Годы идут, а рядом всё так же тепло.</figcaption></figure>
+  <figure class="small r"><img src="photos/7.jpg" loading="lazy" alt="Мама рядом с невестой"><figcaption>Твоя нежность в каждом взгляде.</figcaption></figure>
+  <figure><img src="photos/8.jpg" loading="lazy" alt="Мама поправляет невесте головной убор"><figcaption>Твои руки всегда заботятся о нас.</figcaption></figure>
+</section>
+
+<footer>
+  <p>Мама, будь здорова и счастлива.<br>Мы тебя очень любим!</p>
+  <button class="heart" aria-label="Отправить маме сердечки">♥</button>
+</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
